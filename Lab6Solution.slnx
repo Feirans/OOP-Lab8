@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LabConsole/LabConsole.csproj" />
+  <Project Path="LabLibrary/LabLibrary.csproj" />
+</Solution>
